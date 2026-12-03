@@ -36,3 +36,9 @@ Cloudflare Pages 与 GitHub Actions 都能从公开 GitHub 仓库安装，无需
 - 不要只改代码不打 tag（下游靠 tag 锁定版本）。
 - 不要提交任何密钥。
 - 不要跳过 `git pull --rebase` 直接 push。
+
+## 全局文档与 Git 规范
+
+- Git 分支、提交、PR：遵循 [`bayjf/docs/GIT-CONVENTION.md`](../bayjf/docs/GIT-CONVENTION.md)。
+- 文档目录、命名、handoff 与归档：遵循 [`bayjf/docs/DOC-CONVENTION.md`](../bayjf/docs/DOC-CONVENTION.md)。
+- 本仓文档入口：[`docs/README.md`](docs/README.md)。
